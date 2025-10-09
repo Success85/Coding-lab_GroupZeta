@@ -2,7 +2,7 @@
 
 baseDir="hospital_data"
 activeDir="$baseDir/active_logs"
-archiveDir="$baseDir/archives"
+archiveDir="$baseDir/archived_logs"
 reportsDir="$baseDir/reports"
 
 archive_log() {
