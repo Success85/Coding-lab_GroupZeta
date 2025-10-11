@@ -1,1 +1,0 @@
-This project simulates hospital devices that record patient vitals and resource usage. It includes automated scripts for archiving logs with timestamps, analyzing device performance, and generating reports, demonstrating practical proficiency in shell scripting, log automation, and data analytics.
